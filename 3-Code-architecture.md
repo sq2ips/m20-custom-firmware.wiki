@@ -1,0 +1,4 @@
+# Codebase
+The code is writen in C using STM32CubeMX (not to be confused with STM32CubeIDE) generated project. It made the first stages of development easier allowing for high level peripherals manipulation.
+The system libraries are not standard HAL but Low Layer (LL) ones. The reason is the chip flash size is only 32KB that combined with HAL gave a very limited space for any usable code. That is also why many standard libraries functions are implemented separately (like string.h) or not used at all (like stdlib.h).
+The code is compiled using arm-none-eabi toolchain (version 15.1.0 is used). It is able to fit into the original STM32L051R6T6 chip.
