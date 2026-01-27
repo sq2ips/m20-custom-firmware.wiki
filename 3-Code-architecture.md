@@ -1,6 +1,4 @@
-Here is the corrected version with grammar, spelling, and clarity improved, while preserving the original structure and meaning:
 
----
 
 # Codebase
 
